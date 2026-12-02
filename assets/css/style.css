@@ -364,3 +364,120 @@ section[id] {
         transform: none;
     }
 }
+
+/* ==============================
+   Technical Skills Section
+================================= */
+
+.skills-section {
+    background: var(--background);
+}
+
+.section-description {
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+.skill-category {
+    background: var(--surface);
+    border: 1px solid rgba(167, 139, 250, 0.12);
+    border-radius: 16px;
+    padding: 28px;
+    height: 100%;
+    transition: border-color 0.3s ease;
+}
+
+.skill-category:hover {
+    border-color: rgba(167, 139, 250, 0.4);
+}
+
+.skill-category h3 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--primary-light);
+    margin-bottom: 25px;
+}
+
+.skill-category h3 i {
+    font-size: 22px;
+}
+
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 110px;
+    min-height: 110px;
+    padding: 15px 8px;
+    background: rgba(139, 92, 246, 0.05);
+    border: 1px solid rgba(167, 139, 250, 0.1);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.skill-item i {
+    font-size: 38px;
+}
+
+.skill-item span {
+    color: var(--text-primary);
+    font-size: 12px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.skill-item:hover {
+    transform: translateY(-6px);
+    background: rgba(139, 92, 246, 0.12);
+    border-color: var(--primary-light);
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.15);
+}
+
+/* Skills Responsive Design */
+
+@media (max-width: 767px) {
+    .skill-category {
+        padding: 20px;
+    }
+
+    .skill-category h3 {
+        font-size: 16px;
+    }
+
+    .skills-grid {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .skill-item {
+        width: 90px;
+        min-height: 95px;
+    }
+
+    .skill-item i {
+        font-size: 30px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .skill-item {
+        transition: none;
+    }
+
+    .skill-item:hover {
+        transform: none;
+    }
+}
