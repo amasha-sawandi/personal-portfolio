@@ -481,3 +481,197 @@ section[id] {
         transform: none;
     }
 }
+
+/* ==============================
+   Featured Projects Section
+================================= */
+
+.projects-section {
+    background: #111426;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: var(--surface);
+    border: 1px solid rgba(167, 139, 250, 0.12);
+    border-radius: 18px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary-light);
+    box-shadow: 0 15px 40px rgba(139, 92, 246, 0.15);
+}
+
+.project-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #211c39;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.05);
+}
+
+.project-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 25px;
+}
+
+.project-type {
+    align-self: flex-start;
+    display: inline-block;
+    color: var(--primary-light);
+    background: rgba(139, 92, 246, 0.12);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.project-content h3 {
+    color: var(--text-primary);
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.project-description {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Individual Contribution */
+
+.project-contribution {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px;
+    margin-bottom: 20px;
+    border-left: 3px solid var(--primary);
+    border-radius: 6px;
+    background: rgba(139, 92, 246, 0.07);
+}
+
+.project-contribution i {
+    color: var(--primary-light);
+    font-size: 20px;
+}
+
+.project-contribution strong {
+    color: var(--primary-light);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.project-contribution p {
+    color: var(--text-primary);
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 4px 0 0;
+}
+
+/* Technology Tags */
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.project-tech span {
+    padding: 6px 10px;
+    background: rgba(139, 92, 246, 0.10);
+    border: 1px solid rgba(167, 139, 250, 0.12);
+    border-radius: 6px;
+    color: var(--primary-light);
+    font-size: 11px;
+}
+
+/* Project Buttons */
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid rgba(167, 139, 250, 0.12);
+}
+
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border: 1px solid var(--primary-light);
+    border-radius: 8px;
+    color: var(--primary-light);
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.project-link:hover {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+}
+
+.live-link {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+}
+
+.live-link:hover {
+    background: #7c3aed;
+}
+
+/* Responsive Design */
+
+@media (max-width: 767px) {
+    .project-content {
+        padding: 20px;
+    }
+
+    .project-content h3 {
+        font-size: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project-card,
+    .project-image img,
+    .project-link {
+        transition: none;
+    }
+
+    .project-card:hover,
+    .project-card:hover .project-image img {
+        transform: none;
+    }
+}
