@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.local
+
+# Dependencies
+node_modules/
+
+# Log files
+*.log
