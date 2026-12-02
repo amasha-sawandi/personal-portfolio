@@ -219,3 +219,148 @@ body {
         padding-top: 20px;
     }
 }
+
+/* ==============================
+   Common Section Styles
+================================= */
+
+.section-padding {
+    padding: 100px 0;
+}
+
+section[id] {
+    scroll-margin-top: 90px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-label {
+    color: var(--primary-light);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-size: clamp(32px, 4vw, 42px);
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.section-heading h2 span {
+    color: var(--primary-light);
+}
+
+.section-line {
+    width: 60px;
+    height: 4px;
+    background: var(--primary);
+    border-radius: 10px;
+    margin: auto;
+}
+
+/* ==============================
+   About Me Section
+================================= */
+
+.about-section {
+    background: #111426;
+    border-top: 1px solid rgba(167, 139, 250, 0.08);
+}
+
+.about-content h3 {
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+
+.about-content p {
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.about-content .btn {
+    margin-top: 10px;
+}
+
+.about-card {
+    background: var(--surface);
+    border: 1px solid rgba(167, 139, 250, 0.12);
+    border-radius: 16px;
+    padding: 25px;
+    height: 100%;
+    transition: all 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary-light);
+    box-shadow: 0 10px 30px rgba(139, 92, 246, 0.12);
+}
+
+.about-card i {
+    display: inline-block;
+    color: var(--primary-light);
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.about-card h4 {
+    color: var(--primary-light);
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.about-card p {
+    color: var(--text-primary);
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.about-card span {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+/* About Section Responsive */
+
+@media (max-width: 767px) {
+    .section-padding {
+        padding: 70px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 40px;
+    }
+
+    .about-content {
+        text-align: center;
+    }
+
+    .about-content h3 {
+        font-size: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .about-card {
+        transition: none;
+    }
+
+    .about-card:hover {
+        transform: none;
+    }
+}
